@@ -1,4 +1,5 @@
 import { db } from "../db/db";
+import { sortReportsByField } from "../utils/reportUtils";
 
 export function saveReport(report) {
     if (isReportExist(report) !== undefined) {
