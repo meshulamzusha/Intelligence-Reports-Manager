@@ -17,3 +17,8 @@ function isReportExist(report) {
 function getReports() {
     return sortReportsByField(db, id)
 }
+
+
+function getReportsSortedByField(fieldName) {
+    return sortReportsByField(db, fieldName)
+}
