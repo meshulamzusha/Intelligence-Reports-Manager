@@ -1,6 +1,6 @@
 import { generateAutoId } from "../utils/reportUtils"
 import { db } from "../db/db"
-import { getReportById, saveReport, editReport } from "../repositories/reportRepository"
+import { getReportById, saveReport, editReport, deleteReportById } from "../repositories/reportRepository"
 
 export function PrepareReportForSaving(report) {
     if (report.id === '') {
@@ -60,6 +60,17 @@ export function editReportService(id, updates) {
         throw new Error("No report exists with the given ID.");
     } else {
         editReport(id, updates)
+    }
+}
+
+
+export function deleteReportByIdService(id) {
+    report = db.find(({ id }) => id === report.id);
+
+    if (report === undefined) {
+        throw new Error("No report exists with the given ID.");
+    } else {
+        deleteReportById(id)
     }
 }
 
