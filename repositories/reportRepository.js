@@ -6,27 +6,27 @@ export function saveReport(report) {
 }
 
 
-function getReports() {
+export function getReports() {
     return sortReportsByField(db, id)
 }
 
 
-function getReportsSortedByField(fieldName) {
+export function getReportsSortedByField(fieldName) {
     return sortReportsByField(db, fieldName)
 }
 
 
-function getReportById(id) {
+export function getReportById(id) {
     return db.find(({ id }) => id === report.id)
 }
 
 
-function deleteReportById(id) {
+export function deleteReportById(id) {
     db.splice(db.findIndex(report => report.id === id), 1)
 }
 
 
-function editReport(id, updates) {
+export function editReport(id, updates) {
     const report = getReportById(id)
 
     Object.keys(report).forEach(key => {
