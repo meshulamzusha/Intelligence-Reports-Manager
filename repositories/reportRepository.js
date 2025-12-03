@@ -33,3 +33,8 @@ function getReportById(id) {
         return report
     }
 }
+
+
+function deleteReportById(id) {
+    db.splice(db.findIndex(report => report.id === id), 1)
+}
