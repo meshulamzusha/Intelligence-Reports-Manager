@@ -13,3 +13,12 @@ export function PrepareReportForSaving(report) {
 } 
 
 
+export function validateReport(report) {
+    const type = typeof report.id
+    
+    if (type !== 'string' || type !== 'number') {
+        throw new Error("Not valid ID entered");
+    }
+}
+
+
