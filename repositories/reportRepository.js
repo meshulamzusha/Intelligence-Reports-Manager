@@ -22,3 +22,14 @@ function getReports() {
 function getReportsSortedByField(fieldName) {
     return sortReportsByField(db, fieldName)
 }
+
+
+function getReportById(id) {
+    report = db.find(({ id }) => id === report.id)
+
+    if (report === undefined) {
+        throw new Error("Report not exist");
+    } else {
+        return report
+    }
+}
