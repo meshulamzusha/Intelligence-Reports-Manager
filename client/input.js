@@ -16,3 +16,13 @@ const terroristNameUserInput = questionFactory("Enter the name of the terrorist 
 const terroristWeaponsUserInput = questionFactory("Enter a list of weapons the terrorist has (x, y, z)")
 
 const reportTextUserInput = questionFactory("Enter the report content (free text)")
+
+
+export function handleNewReportChoice() {
+    return {
+        id: reportIdUserInput(),
+        terroristName: terroristNameUserInput(),
+        weapons: terroristWeaponsUserInput().split(', '),
+        text: reportTextUserInput()
+    }
+}
