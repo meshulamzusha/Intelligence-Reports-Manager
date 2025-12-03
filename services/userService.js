@@ -1,4 +1,5 @@
 import { generateAutoId } from "../utils/reportUtils"
+import { db } from "../db/db"
 
 export function PrepareReportForSaving(report) {
     if (report.id === '') {
