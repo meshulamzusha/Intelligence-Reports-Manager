@@ -6,3 +6,8 @@ export function generateAutoId(params) {
 
     return autoId;
 }
+
+
+export function sortReportsByField(db, fieldName) {
+    return db.toSorted((a, b) => {a.fieldName.localCompare(b.fieldName)})
+}
