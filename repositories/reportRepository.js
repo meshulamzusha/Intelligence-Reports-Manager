@@ -24,3 +24,17 @@ function getReportById(id) {
 function deleteReportById(id) {
     db.splice(db.findIndex(report => report.id === id), 1)
 }
+
+
+function editReport(id, updates) {
+    const report = getReportById(id)
+
+    Object.keys(report).forEach(key => {
+        if (Object.hasOwn(updates, key)) {
+            report[key] = updates[key]
+        }
+    })
+
+    const reportIndex = db.findIndex((report => report.id === id))
+    db.splice(reportIndex, 1, report)
+}
