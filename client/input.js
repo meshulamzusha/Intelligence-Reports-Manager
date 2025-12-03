@@ -18,7 +18,7 @@ const terroristWeaponsUserInput = questionFactory("Enter a list of weapons the t
 const reportTextUserInput = questionFactory("Enter the report content (free text)")
 
 
-export function handleNewReportChoice() {
+export function createReport() {
     return {
         id: reportIdUserInput(),
         terroristName: terroristNameUserInput(),
