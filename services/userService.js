@@ -18,16 +18,19 @@ export function PrepareReportForSaving(report) {
 export function validateReport(report) {
     const type = typeof report.id
     const exist = db.find(({ id }) => id === report.id)
+    let isValid = true
     
     if (type !== 'string' && type !== 'number') {
         throw new Error("Not valid ID entered");
+        isValid = false
     }
 
-    if (exist === undefined) {
-        saveReport(report)
-    } else {
+    if (exist !== undefined) {
         throw new Error("A report with the given ID exists.");
+        isValid = false
     }
+
+    return isValid
 }
 
 
