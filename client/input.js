@@ -9,7 +9,7 @@ export function questionFactory(message) {
 
 export const choiceUserInput = questionFactory("Choose");
 
-export const reportIdUserInput = questionFactory("Enter the report ID (if you do not enter one, an ID will be automatically generated)")
+export const reportIdUserInput = questionFactory("Enter the report ID")
 
 export const terroristNameUserInput = questionFactory("Enter the name of the terrorist the report is about (if you don't enter the name, it will be Muhammad)")
 
