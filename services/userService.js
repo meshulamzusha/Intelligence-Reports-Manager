@@ -1,6 +1,6 @@
 import { generateAutoId } from "../utils/reportUtils"
 import { db } from "../db/db"
-import { getReportById } from "../repositories/reportRepository"
+import { getReportById, saveReport } from "../repositories/reportRepository"
 
 export function PrepareReportForSaving(report) {
     if (report.id === '') {
@@ -17,9 +17,16 @@ export function PrepareReportForSaving(report) {
 
 export function validateReport(report) {
     const type = typeof report.id
+    const exist = db.find(({ id }) => id === report.id)
     
     if (type !== 'string' && type !== 'number') {
         throw new Error("Not valid ID entered");
+    }
+
+    if (exist === undefined) {
+        saveReport(report)
+    } else {
+        throw new Error("A report with the given ID exists.");
     }
 }
 
