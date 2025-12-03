@@ -11,3 +11,8 @@ function isReportExist(report) {
     const exist = db.find(({ id }) => id === report.id)
     return exist
 }
+
+
+function getReports() {
+    return sortReportsByField(db, id)
+}
