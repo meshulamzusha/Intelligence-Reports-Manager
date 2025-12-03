@@ -34,6 +34,14 @@ export function validateReport(report) {
 }
 
 
+export function saveReportService(report) {
+    if (validateReport(report)) {
+        const reportToSave = PrepareReportForSaving(report);
+        saveReport(reportToSave);
+    }
+}
+
+
 function getReportByIdService(id) {
     report = db.find(({ id }) => id === report.id)
 
