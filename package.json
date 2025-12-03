@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/meshulamzusha/Intelligence-Reports-Manager/issues"
   },
-  "homepage": "https://github.com/meshulamzusha/Intelligence-Reports-Manager#readme"
+  "homepage": "https://github.com/meshulamzusha/Intelligence-Reports-Manager#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
 }
