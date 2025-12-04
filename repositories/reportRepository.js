@@ -1,5 +1,5 @@
-import { db } from "../db/db";
-import { sortReportsByField } from "../utils/reportUtils";
+import { db } from "../db/db.js";
+import { sortReportsByField } from "../utils/reportUtils.js";
 
 export function saveReport(report) {
     db.push(report)
