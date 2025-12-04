@@ -16,8 +16,8 @@ export function getReportsSortedByField(fieldName) {
 }
 
 
-export function getReportById(id) {
-    return db.find(({ id }) => id === report.id)
+export function getReportById(reportId) {
+    return db.find(({ id }) => id === reportId)
 }
 
 

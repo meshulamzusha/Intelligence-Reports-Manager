@@ -42,13 +42,13 @@ export function saveReportService(report) {
 }
 
 
-export function getReportByIdService(id) {
-    const report = db.find(({ id }) => id === report.id)
+export function getReportByIdService(reportId) {
+    const report = db.find(({ id }) => id === reportId)
 
     if (report === undefined) {
         throw new Error("Report not exist");
     } else {
-        return getReportById(id)
+        return getReportById(reportId)
     }
 }
 
