@@ -1,6 +1,6 @@
-import { generateAutoId } from "../utils/reportUtils"
-import { db } from "../db/db"
-import { getReportById, saveReport, editReport, deleteReportById } from "../repositories/reportRepository"
+import { generateAutoId } from "../utils/reportUtils.js"
+import { db } from "../db/db.js"
+import { getReportById, saveReport, editReport, deleteReportById } from "../repositories/reportRepository.js"
 
 export function PrepareReportForSaving(report) {
     if (report.id === '') {
