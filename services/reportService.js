@@ -43,7 +43,7 @@ export function saveReportService(report) {
 
 
 export function getReportByIdService(id) {
-    report = db.find(({ id }) => id === report.id)
+    const report = db.find(({ id }) => id === report.id)
 
     if (report === undefined) {
         throw new Error("Report not exist");
@@ -54,7 +54,7 @@ export function getReportByIdService(id) {
 
 
 export function editReportService(id, updates) {
-    report = db.find(({ id }) => id === report.id);
+    const report = db.find(({ id }) => id === report.id);
 
     if (report === undefined) {
         throw new Error("No report exists with the given ID.");
@@ -65,7 +65,7 @@ export function editReportService(id, updates) {
 
 
 export function deleteReportByIdService(id) {
-    report = db.find(({ id }) => id === report.id);
+    const report = db.find(({ id }) => id === report.id);
 
     if (report === undefined) {
         throw new Error("No report exists with the given ID.");
