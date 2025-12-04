@@ -7,7 +7,7 @@ export function saveReport(report) {
 
 
 export function getReports() {
-    return sortReportsByField(db, id)
+    return sortReportsByField(db, "id")
 }
 
 
