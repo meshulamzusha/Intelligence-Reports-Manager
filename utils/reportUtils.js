@@ -9,5 +9,7 @@ export function generateAutoId(params) {
 
 
 export function sortReportsByField(db, fieldName) {
-    return db.toSorted((a, b) => {a.fieldName.localCompare(b.fieldName)})
+    const copy = [...db];
+    
+    return copy.sort((a, b) => {a.fieldName.localCompare(b.fieldName)});
 }
